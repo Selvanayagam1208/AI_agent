@@ -1,0 +1,5 @@
+com\selenium\test\utils\DriverFactory.class
+com\selenium\test\pages\LoginPage.class
+com\selenium\test\pages\ProductPage.class
+com\selenium\test\pages\BasePage.class
+com\selenium\test\utils\ConfigReader.class

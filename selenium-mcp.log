@@ -1,0 +1,4 @@
+2025-10-16 14:08:50.002 [main] INFO  com.selenium.mcp.server.Main - Starting Selenium MCP server with stdio transport
+2025-10-16 14:08:50.442 [main] INFO  com.selenium.mcp.server.StdioServer - Starting Selenium MCP server with stdio transport
+2025-10-16 14:14:29.241 [main] INFO  com.selenium.mcp.server.Main - Starting Selenium MCP server with stdio transport
+2025-10-16 14:14:29.451 [main] INFO  com.selenium.mcp.server.StdioServer - Starting Selenium MCP server with stdio transport
